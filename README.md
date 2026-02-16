@@ -2,8 +2,18 @@
 
 **Project Code Name**: `webapp`  
 **Version**: 1.0.0  
-**Status**: 📝 Planning Complete → Ready for Implementation  
+**Status**: ✅ Phase 1 Complete → Phase 2 Ready  
 **Date**: February 16, 2026
+
+## 🌐 Live URLs
+
+| Service | URL | Status |
+|---------|-----|--------|
+| **Production** | https://webapp-f2o.pages.dev | ✅ Live |
+| **API Endpoint** | https://webapp-f2o.pages.dev/api/hello | ✅ OK |
+| **Development** | https://3000-i0ygejf0813r24grq2zpy-cc2fbc16.sandbox.novita.ai | ✅ Running |
+| **GitHub** | https://github.com/Estes786/NEIGHBORD.PRJCT.1.1 | ✅ Public |
+| **Supabase** | https://ouleflflruviihmpgiwkhj.supabase.co | ⏳ Schema Pending |
 
 ---
 
